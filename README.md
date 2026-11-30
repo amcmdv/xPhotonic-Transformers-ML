@@ -25,7 +25,8 @@ experimental data.
 | Path | What it is | Status |
 | --- | --- | --- |
 | [`publications/2026-11-30-code-review-public-report.md`](publications/2026-11-30-code-review-public-report.md) | Code review public report: purpose, design decisions, review method, findings by category, verification and limitations | Draft 0.1, not approved |
-| [`publications/README.md`](publications/README.md) | Index of publications and what is withheld | — |
+| [`publications/2026-10-25-photonic-band-energy.md`](publications/2026-10-25-photonic-band-energy.md) | Technical note: where each part of the photonic band energy ε(k) = +2\|J\| cos k comes from, traced to mathematics, physical law or modelling assumption | Version 1.0 |
+| [`publications/README.md`](publications/README.md) | Index of publications | — |
 | [`PROVENANCE.md`](PROVENANCE.md) | Where each file came from, its checksum, and the rule that decides what may be copied here | — |
 | [`LICENSE`](LICENSE), [`NOTICE`](NOTICE) | Terms of use and attribution | — |
 
