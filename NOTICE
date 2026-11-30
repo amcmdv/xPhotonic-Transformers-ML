@@ -1,0 +1,10 @@
+xPhotonic-Transformers-ML
+
+Copyright (c) 2026 Sterling Aegis Equity Holdings Limited (SAEHL). All rights reserved.
+See LICENSE. No licence is granted by the presence of these files in this repository.
+
+This repository contains documents only. Third-party software discussed in them (JAX, Optax, NumPy, SciPy) is the
+property of its respective authors and is not included here.
+
+The architecture discussed is described in Rende, Nikolaenko, Viteritti, Sachdev and Zhang, arXiv:2603.02316.
+No text or code from that work is included.
