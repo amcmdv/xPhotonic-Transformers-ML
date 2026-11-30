@@ -12,7 +12,7 @@ never copied here, even though this repository is private.
 
 ## Files
 
-Source commits for copied files (research repository): `74b280087b74ed39120fe944210a71a0af055ae1` for the code review report and the licence terms; `65f246f3b1db9680f4c38a5d9149ea905a663d16` for the band-energy note (both 2026-11-30).
+Source commits for copied files (research repository, 2026-11-30): `c5c40caccac0cff2106104f62459f872f73bb097` on its main branch for the code review report and the licence terms; `673bbf0acd532b4432f5ea3c90b4935e61c6295b` (pending merge to main) for the band-energy note. The checksums below identify the content whichever commit is cited.
 
 | File in this repository | Origin | SHA-256 |
 |---|---|---|
