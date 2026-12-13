@@ -3,8 +3,7 @@
 Public-consumption subset of Sterling Aegis Equity Holdings Limited (SAEHL) research on transformer neural quantum
 states for photonic lattices.
 
-**Status: private staging copy. Nothing here is approved for public release yet.** The repository holds only
-material written for readers outside the research project; the research code, tests, evidence and internal records
+The repository holds only material written for readers outside the research project; the research code, tests, evidence and internal records
 stay in a separate private repository.
 
 ## What the research is
